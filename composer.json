@@ -10,7 +10,7 @@
         "laravel/framework": "^12.0",
         "laravel/sanctum": "^4.2",
         "laravel/tinker": "^2.10.1",
-        "rainwaves/lara-auth-suite": "^1.0",
+        "rainwaves/lara-auth-suite": "2.0.0",
         "spatie/laravel-permission": "^6.23"
     },
     "require-dev": {
